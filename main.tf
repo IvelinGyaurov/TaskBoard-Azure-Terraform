@@ -1,5 +1,12 @@
-
 terraform {
+  backend "azurerm" {
+    resource_group_name  = "terraform-state-rg"
+    storage_account_name = "taskboardtfstateivo2026"
+    container_name       = "tfstate"
+    key                  = "taskboard/terraform.tfstate"
+    use_azuread_auth     = true
+  }
+
   required_providers {
     azurerm = {
       source  = "hashicorp/azurerm"
