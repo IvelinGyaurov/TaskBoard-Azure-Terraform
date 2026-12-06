@@ -1,0 +1,10 @@
+
+resource_group_name   = "taskboard-rg"
+location              = "spaincentral"
+app_service_plan_name = "taskboard-plan"
+app_service_name      = "taskboard-app"
+sql_server_name       = "taskboard-sql"
+sql_database_name     = "taskboard-db"
+sql_admin_username    = "taskboardadmin"
+firewall_rule_name    = "AllowAzureServices"
+github_repo_url       = "https://github.com/IvelinGyaurov/TaskBoard-Azure-Terraform"
