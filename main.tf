@@ -34,6 +34,12 @@ resource "random_integer" "name" {
 resource "azurerm_resource_group" "rg" {
   name     = "${var.resource_group_name}-${random_integer.name.result}"
   location = var.location
+
+  tags = {
+    Environment = "Coursework"
+    Project     = "TaskBoard"
+    ManagedBy   = "Terraform"
+  }
 }
 
 resource "azurerm_service_plan" "plan" {
